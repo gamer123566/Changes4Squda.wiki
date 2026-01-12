@@ -15,7 +15,7 @@ When the timer runs out, you float into the air, wither and **_DIE_**
 <br>
 ![Anti-Gloves Power-up Box Icon](https://cdn.discordapp.com/attachments/1306778445459755088/1460050710724087838/powerupStrong.png?ex=696581af&is=6964302f&hm=f5ad155d3e8384848fc910ca14a3eecee48fe868b5a097eba398e57bbfd99ec6&)
 # Anti-Gloves
-Makes the user be able to punch really fast. (every 100~ms)
+Makes the user be able to punch really fast (every 100~ms), but makes their punches weaker. (1.0>0.4)
 <br>
 <br>
 <br>
